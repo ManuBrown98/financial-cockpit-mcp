@@ -10,7 +10,7 @@ dist/
 *.sqlite
 *.db
 # Personal data never belongs in this repo
-models/
-private/
+/models/
+/private/
 *.xlsx
 *.xlsm
