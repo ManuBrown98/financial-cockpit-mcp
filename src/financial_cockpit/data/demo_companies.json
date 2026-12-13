@@ -1,0 +1,38 @@
+{
+  "_notice": "DEMO DATA. All companies, figures and models below are fictitious and exist only to exercise the tools.",
+  "companies": {
+    "DEMO1": {
+      "name": "Acme Robotics (demo)",
+      "sector": "Industrials",
+      "currency": "USD",
+      "profile": "Fictitious maker of warehouse robots. Used for demos only.",
+      "results": [
+        {"period": "FY2025-Q3", "end": "2025-09-30", "revenue": 410.0, "operating_income": 52.0, "eps": 0.81},
+        {"period": "FY2025-Q4", "end": "2025-12-31", "revenue": 455.0, "operating_income": 61.0, "eps": 0.95}
+      ],
+      "segments": [
+        {"period": "FY2025-Q4", "segment": "Hardware", "revenue": 300.0},
+        {"period": "FY2025-Q4", "segment": "Software & services", "revenue": 155.0}
+      ],
+      "kpis": [{"period": "FY2025-Q4", "name": "Installed robots", "value": 12800, "unit": "units"}],
+      "consensus": {"as_of": "2026-01-15", "target_price": 48.0, "rating": "buy", "analysts": 12,
+                    "forward_revenue": {"FY2026": 1950.0, "FY2027": 2240.0}}
+    },
+    "DEMO2": {
+      "name": "Northwind Payments (demo)",
+      "sector": "Financials",
+      "currency": "EUR",
+      "profile": "Fictitious European payments processor. Used for demos only.",
+      "results": [
+        {"period": "FY2025-H2", "end": "2025-12-31", "revenue": 820.0, "operating_income": 190.0, "eps": 1.42}
+      ],
+      "segments": [
+        {"period": "FY2025-H2", "segment": "Merchant acquiring", "revenue": 610.0},
+        {"period": "FY2025-H2", "segment": "Issuing", "revenue": 210.0}
+      ],
+      "kpis": [{"period": "FY2025-H2", "name": "Total payment volume", "value": 96.5, "unit": "EUR bn"}],
+      "consensus": {"as_of": "2026-01-15", "target_price": 31.0, "rating": "hold", "analysts": 9,
+                    "forward_revenue": {"FY2026": 1760.0}}
+    }
+  }
+}

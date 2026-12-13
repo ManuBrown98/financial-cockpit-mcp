@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+*.sqlite
+*.db
+# Personal data never belongs in this repo
+models/
+private/
+*.xlsx
+*.xlsm

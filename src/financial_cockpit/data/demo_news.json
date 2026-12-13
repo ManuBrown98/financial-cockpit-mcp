@@ -1,0 +1,4 @@
+[
+  {"ticker": "DEMO1", "published": "2026-01-20T08:00:00Z", "source": "example.com", "title": "Acme Robotics (demo) announces new warehouse contract", "url": "https://example.com/news/acme-contract", "tags": ["contract"]},
+  {"ticker": "DEMO2", "published": "2026-01-22T09:30:00Z", "source": "example.org", "title": "Northwind Payments (demo) reports higher payment volume", "url": "https://example.org/news/northwind-volume", "tags": ["results"]}
+]
