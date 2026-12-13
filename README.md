@@ -51,6 +51,17 @@ All tools are read-only. Missing data is returned as `null` or with a `reason`, 
 
 Ask your assistant: *"Compare DEMO1's consensus target with my own model, and tell me whether this week's news or X activity changes anything."* The assistant calls `consensus`, `user_model`, `news` and `x_signals`, and answers with each source kept separate — analyst numbers are never mixed with your assumptions.
 
+## X post history → consensus and estimates (in development)
+
+The author's private setup already keeps, for each company, a history of posts from a curated list of X accounts (analysts, industry experts, company insiders' public statements). The next step, now being built, is to turn that history into **community-driven consensus and estimates**:
+
+1. Collect posts per company from user-chosen accounts through the official X API (your own credentials).
+2. Extract the numbers people state (revenue, margins, EPS, targets), with the post link as the source.
+3. Aggregate them into a dated consensus and estimate series, kept separate from analyst consensus and from your own model.
+4. Track revisions over time, so an assistant can tell whether the crowd is moving ahead of the official numbers.
+
+In this repository today, `x_signals` returns recent posts with links and metrics; the extraction and aggregation steps are on the roadmap below.
+
 ## Quick start (demo, no credentials needed)
 
 ```bash
@@ -81,6 +92,7 @@ Copy `.env.example` to `.env` and set:
 
 ## Roadmap
 
+- [ ] Build consensus and estimate series from X post history (extraction, aggregation, revisions)
 - [ ] Full OAuth 2.1 authorization server (PKCE, dynamic client registration) with read-only scope
 - [ ] Ingestion adapters: SEC XBRL filings, RSS news feeds
 - [ ] Spreadsheet / Google Sheets → model JSON exporter
@@ -99,6 +111,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## En español
 
-`financial-cockpit-mcp` es un conector MCP de solo lectura que permite a un asistente de IA cruzar datos de empresas, noticias, señales de X y **tus propios modelos de valoración**, sin encerrarlos en una plataforma cerrada. Los modelos se leen de una carpeta local y no se suben a ningún servidor. Las noticias se guardan como metadatos y enlaces, sin el texto del artículo. X se consulta con la API oficial y las credenciales de cada usuario.
+`financial-cockpit-mcp` es un conector MCP de solo lectura que permite a un asistente de IA cruzar datos de empresas, noticias, señales de X y **tus propios modelos de valoración**, sin encerrarlos en una plataforma cerrada. Los modelos se leen de una carpeta local y no se suben a ningún servidor. Las noticias se guardan como metadatos y enlaces, sin el texto del artículo. X se consulta con la API oficial y las credenciales de cada usuario. En desarrollo: construir consenso y estimaciones a partir del histórico de posts de cuentas elegidas en X.
 
 Es un proyecto en fase temprana: el núcleo genérico de una herramienta que el autor usa a diario para su análisis personal, publicado con datos ficticios. Para probarlo: `pip install -e .` y `python -m financial_cockpit.server --http 8765`.
